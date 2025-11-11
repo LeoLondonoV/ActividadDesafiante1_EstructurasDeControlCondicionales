@@ -59,7 +59,7 @@ namespace ActividadDesafiante1_EstructurasDeControlCondicionales
                         Console.WriteLine("1. Ver lista de usuarios");
                         Console.WriteLine("2. Nuevo usuario");
                         Console.WriteLine("3. Editar información de usuario (buscar por c.c)");
-                        Console.WriteLine("4. Salir de Gestión de usuarios (Menú principal");
+                        Console.WriteLine("4. Salir de Gestión de usuarios (Menú principal)");
                         Console.WriteLine("-----------------------------------------------------");
                         Console.WriteLine("Seleccione una opción");
                         opcion = int.Parse(Console.ReadLine());
@@ -109,8 +109,12 @@ namespace ActividadDesafiante1_EstructurasDeControlCondicionales
                                 }
                                 break;
                             case 4:
-                                Console.WriteLine("regresar al menú anterior");
-                                return;
+                                Console.WriteLine("regresar al menú principal");
+                                Console.WriteLine("------------------------MENÚ------------------------");
+                                Console.WriteLine("1. Gestión de usuarios      2. Gestion de artículos");
+                                Console.WriteLine("3. Gestión de ventas        4. Salir del programa");
+                                Console.WriteLine("-----------------------------------------------------");
+                                break;
                             default:
                                 Console.WriteLine("Ingrese una opción valida");
                                 break;
@@ -145,7 +149,7 @@ namespace ActividadDesafiante1_EstructurasDeControlCondicionales
                         Console.WriteLine("1. Ver lista de artículos");
                         Console.WriteLine("2. Nuevo artículo");
                         Console.WriteLine("3. Editar información del artículo (buscar por id)");
-                        Console.WriteLine("4. Salir de Gestión de articulos (Menú principal");
+                        Console.WriteLine("4. Salir de Gestión de articulos (Menú principal)");
                         Console.WriteLine("-----------------------------------------------------");
                         Console.WriteLine("Seleccione una opción");
                         opcion = int.Parse(Console.ReadLine());
@@ -195,8 +199,12 @@ namespace ActividadDesafiante1_EstructurasDeControlCondicionales
                                 }
                                 break;
                             case 4:
-                                Console.WriteLine("regresar al menú anterior");
-                                return;
+                                Console.WriteLine("regresar al menú principal");
+                                Console.WriteLine("------------------------MENÚ------------------------");
+                                Console.WriteLine("1. Gestión de usuarios      2. Gestion de artículos");
+                                Console.WriteLine("3. Gestión de ventas        4. Salir del programa");
+                                Console.WriteLine("-----------------------------------------------------");
+                                break;
                             default:
                                 Console.WriteLine("Ingrese una opción valida");
                                 break;
@@ -213,7 +221,7 @@ namespace ActividadDesafiante1_EstructurasDeControlCondicionales
                         Console.WriteLine("-----------------------------------------------------");
                         Console.WriteLine("Menú de opciones del modulo");
                         Console.WriteLine("1. Registrar venta");
-                        Console.WriteLine("2. Salir de Gestión de venta (Menú principal");
+                        Console.WriteLine("2. Salir de Gestión de venta (Menú principal)");
                         Console.WriteLine("-----------------------------------------------------");
                         Console.WriteLine("Seleccione una opción");
                         opcion = int.Parse(Console.ReadLine());
@@ -232,8 +240,12 @@ namespace ActividadDesafiante1_EstructurasDeControlCondicionales
                                     Console.WriteLine("No hay cantidad suficiente del artículo.");
                                     break;
                             case 2:
-                                Console.WriteLine("regresar al menú anterior");
-                                return;
+                                Console.WriteLine("regresar al menú principal");
+                                Console.WriteLine("------------------------MENÚ------------------------");
+                                Console.WriteLine("1. Gestión de usuarios      2. Gestion de artículos");
+                                Console.WriteLine("3. Gestión de ventas        4. Salir del programa");
+                                Console.WriteLine("-----------------------------------------------------");
+                                break;
                             default:
                                 Console.WriteLine("Ingrese una opción valida");
                                 break;
@@ -254,3 +266,5 @@ namespace ActividadDesafiante1_EstructurasDeControlCondicionales
         }
     }
 }
+
+
